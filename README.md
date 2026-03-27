@@ -10,7 +10,7 @@ Simple Node.js/Express API with:
 - JWT authentication  
 - Role-based access control (RBAC) with `user` and `admin` roles  
 - Admin user management (block, unblock, promote, demote)  
-- Audit logging for admin actions on users [coreui](https://coreui.io/answers/how-to-implement-role-based-auth-in-nodejs/)
+- Audit logging for admin actions on users
 
 ***
 
@@ -20,7 +20,7 @@ Simple Node.js/Express API with:
 - MongoDB, Mongoose  
 - JWT (`jsonwebtoken`)  
 - Password hashing (`bcryptjs`)  
-- Environment variables (`dotenv`) [digitalocean](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
+- Environment variables (`dotenv`)
 
 ***
 
